@@ -13,7 +13,6 @@ namespace ToysShop.Helpers
         public static string Login { get; set; }
         public static string RoleName { get; set; }
         public static int RoleId { get; set; }
-
         public static bool IsGuest => RoleId == 4;
         public static bool IsClient => RoleId == 1;
         public static bool IsManager => RoleId == 3;

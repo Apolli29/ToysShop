@@ -89,7 +89,6 @@ namespace ToysShop.Converters
 
             return new SolidColorBrush(Colors.White);
         }
-
         public object ConvertBack(object value, Type targetType, object parameter, CultureInfo culture)
         {
             throw new NotImplementedException();
