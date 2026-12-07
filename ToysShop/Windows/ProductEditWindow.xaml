@@ -5,7 +5,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:ToysShop.Windows"
         mc:Ignorable="d"
-        Title="Редактирование товара" Height="600" Width="700" WindowStartupLocation="CenterOwner"
+        Title="Редактирование товара" Height="600" Width="800" WindowStartupLocation="CenterOwner"
         ResizeMode="NoResize">
     <Grid Margin="20">
         <Grid.RowDefinitions>
