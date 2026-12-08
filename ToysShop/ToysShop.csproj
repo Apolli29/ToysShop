@@ -170,6 +170,7 @@
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
     </EmbeddedResource>
+    <None Include="docs\ToysStoreER.pdf" />
     <None Include="packages.config" />
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
@@ -187,6 +188,8 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
+    <Resource Include="docs\usecase123.png" />
+    <Resource Include="docs\блоксхема.png" />
     <Content Include="images\1.JPG">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Content>
